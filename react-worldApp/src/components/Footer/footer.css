@@ -1,0 +1,74 @@
+/* Reset margins and paddings for the footer components */
+.site-footer,
+.site-footer * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Main Footer Container */
+.site-footer {
+  background-color: #1a1a1a;
+  color: #dddddd;
+  padding: 40px 20px 20px 20px;
+  font-size: 15px;
+}
+
+/* Flexbox layout for structural columns */
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 30px;
+}
+
+/* Individual Column Settings */
+.footer-column {
+  flex: 1;
+  min-width: 250px; /* Forces wrap on smaller display viewports */
+}
+
+.footer-column h3 {
+  color: #ffffff;
+  margin-bottom: 15px;
+  font-size: 18px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.footer-column p {
+  line-height: 1.6;
+  color: #aaaaaa;
+}
+
+/* Link Adjustments */
+.footer-column ul {
+  list-style: none;
+}
+
+.footer-column ul li {
+  margin-bottom: 10px;
+}
+
+.footer-column a {
+  color: #aaaaaa;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-column a:hover {
+  color: #3498db; /* Changes color to blue on cursor hover */
+}
+
+/* Bottom Copyright Bar styling */
+.footer-bottom {
+  text-align: center;
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #333333;
+  color: #777777;
+  font-size: 14px;
+}
